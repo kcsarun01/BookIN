@@ -34,7 +34,7 @@ BookIN/
 
 ### 1. Clone the repository
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/kcsarun01/BookIN.git
 cd BookIN
 ```
 
@@ -87,42 +87,33 @@ Document 3-5 genuine Code0 activities here. For each activity, explain:
 - The final outcome.
 
 Only include activities actually performed using Code0.
-
-## Screenshots
-Add screenshots of:
-- Login and registration
-- Venue browsing
-- Venue details and photo gallery
-- Booking workflow
-- Customer dashboard
-- Venue owner dashboard
-- Admin dashboard
-
-## Author
-BookIN - MERN Sports Venue Booking Application
-
 ## Application Screenshots
 
 ### Home Page
-![BookIN Home Page](screenshots/Screenshot%202026-12-24%20223652.png)
+![Home Page](screenshots/home-page.png)
 
-### Login and Registration
-![Login and Registration](screenshots/Screenshot%202026-12-24%20223717.png)
+### Login
+![Login](screenshots/login.png)
+
+### Registration
+![Registration](screenshots/register.png)
 
 ### Venue Browsing
-![Venue Browsing](screenshots/Screenshot%202026-12-24%20223740.png)
+![Venue Browsing](screenshots/venue-browsing.png)
 
 ### Venue Details
-![Venue Details](screenshots/Screenshot%202026-12-24%20223800.png)
+![Venue Details](screenshots/venue-details.png)
 
-### Booking
-![Booking](screenshots/Screenshot%202026-12-24%20223910.png)
+### Venue Booking
+![Venue Booking](screenshots/venue-booking-time.png)
 
 ### Customer Dashboard
-![Customer Dashboard](screenshots/Screenshot%202026-12-24%20223924.png)
+![Customer Dashboard](screenshots/customer-dashboard.png)
 
 ### Owner Dashboard
-![Owner Dashboard](screenshots/Screenshot%202026-12-24%20224035.png)
+![Owner Dashboard](screenshots/owner-dashboard.png)
+
+### Owner Booking Managemen![Owner Booking Management](screenshots/owner-booking-management.png.png)
 
 ### Admin Dashboard
-![Admin Dashboard](screenshots/Screenshot%202026-12-24%20224123.png)
+![Admin Dashboard](screenshots/admin-dashboard.png)
