@@ -100,3 +100,29 @@ Add screenshots of:
 
 ## Author
 BookIN - MERN Sports Venue Booking Application
+
+## Application Screenshots
+
+### Home Page
+![BookIN Home Page](screenshots/Screenshot%202026-12-24%20223652.png)
+
+### Login and Registration
+![Login and Registration](screenshots/Screenshot%202026-12-24%20223717.png)
+
+### Venue Browsing
+![Venue Browsing](screenshots/Screenshot%202026-12-24%20223740.png)
+
+### Venue Details
+![Venue Details](screenshots/Screenshot%202026-12-24%20223800.png)
+
+### Booking
+![Booking](screenshots/Screenshot%202026-12-24%20223910.png)
+
+### Customer Dashboard
+![Customer Dashboard](screenshots/Screenshot%202026-12-24%20223924.png)
+
+### Owner Dashboard
+![Owner Dashboard](screenshots/Screenshot%202026-12-24%20224035.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/Screenshot%202026-12-24%20224123.png)
