@@ -1,0 +1,517 @@
+
+.owner-dashboard {
+  min-height: 100vh;
+  background: #f7f7fa;
+  color: #292333;
+  font-family: Arial, sans-serif;
+}
+
+.owner-header {
+  min-height: 75px;
+  padding: 15px 6%;
+  background: #ffffff;
+  border-bottom: 1px solid #ece8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.owner-logo {
+  color: #4a2a5e;
+  font-size: 27px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.owner-logo span {
+  color: #8b5fa8;
+}
+
+.owner-header p {
+  margin: 3px 0 0;
+  color: #77717e;
+  font-size: 13px;
+}
+
+.owner-home-btn,
+.owner-refresh-btn {
+  border: 1px solid #6c3b8c;
+  border-radius: 8px;
+  padding: 10px 16px;
+  color: #6c3b8c;
+  background: white;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.owner-content {
+  width: 88%;
+  max-width: 1250px;
+  margin: 35px auto;
+}
+
+.owner-welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.owner-eyebrow {
+  color: #8b5fa8;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.owner-welcome h1 {
+  margin: 8px 0;
+  font-size: 32px;
+  color: #392448;
+}
+
+.owner-welcome p {
+  color: #77717e;
+  line-height: 1.6;
+}
+
+.owner-refresh-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.owner-refresh-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.owner-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.owner-summary-card {
+  padding: 23px;
+  background: white;
+  border: 1px solid #eeeaf1;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(40, 20, 50, 0.04);
+}
+
+.owner-summary-card span {
+  color: #77717e;
+  font-size: 14px;
+}
+
+.owner-summary-card h2 {
+  margin: 12px 0 0;
+  color: #6c3b8c;
+  font-size: 30px;
+}
+
+.owner-venues-section {
+  background: white;
+  padding: 25px;
+  border: 1px solid #eeeaf1;
+  border-radius: 12px;
+}
+
+.owner-section-heading {
+  margin-bottom: 22px;
+}
+
+.owner-section-heading h2 {
+  margin: 0 0 7px;
+  color: #392448;
+}
+
+.owner-section-heading p {
+  margin: 0;
+  color: #77717e;
+  font-size: 14px;
+}
+
+.owner-venues-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.owner-venue-card {
+  overflow: hidden;
+  border: 1px solid #eeeaf1;
+  border-radius: 11px;
+  background: #fff;
+}
+
+.owner-venue-image,
+.owner-venue-placeholder {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.owner-venue-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #8b5fa8;
+  background: #f1eaf5;
+}
+
+.owner-venue-details {
+  padding: 20px;
+}
+
+.owner-venue-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.owner-venue-title h3 {
+  margin: 0;
+  color: #392448;
+  font-size: 19px;
+}
+
+.owner-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.owner-status.approved {
+  color: #258458;
+  background: #e8f7ef;
+}
+
+.owner-status.pending {
+  color: #bd812c;
+  background: #fff3df;
+}
+
+.owner-status.rejected,
+.owner-status.suspended {
+  color: #c24c5b;
+  background: #fdebed;
+}
+
+.owner-venue-description {
+  color: #77717e;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.owner-venue-info {
+  margin-top: 17px;
+}
+
+.owner-venue-info p {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: #625b69;
+  font-size: 13px;
+  margin: 12px 0;
+}
+
+.owner-venue-info svg {
+  flex-shrink: 0;
+  color: #8b5fa8;
+}
+
+.owner-status-note {
+  margin-top: 17px;
+  padding: 11px;
+  border-radius: 7px;
+  background: #fff7e8;
+  color: #a36b1f;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.approved-note {
+  color: #258458;
+  background: #e8f7ef;
+}
+
+.rejected-note {
+  color: #c24c5b;
+  background: #fdebed;
+}
+
+.owner-empty,
+.owner-message {
+  padding: 45px 20px;
+  text-align: center;
+  color: #77717e;
+}
+
+.owner-empty svg {
+  color: #8b5fa8;
+}
+
+.owner-empty h3 {
+  color: #392448;
+}
+
+.owner-error {
+  padding: 15px;
+  border-radius: 8px;
+  color: #c24c5b;
+  background: #fdebed;
+}
+
+@media (max-width: 768px) {
+  .owner-content {
+    width: 92%;
+  }
+
+  .owner-summary {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .owner-venues-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .owner-welcome {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .owner-header {
+    padding: 15px 4%;
+  }
+
+  .owner-logo {
+    font-size: 23px;
+  }
+
+  .owner-home-btn {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .owner-welcome h1 {
+    font-size: 27px;
+  }
+
+  .owner-venues-section {
+    padding: 15px;
+  }
+
+  .owner-venue-title {
+    flex-direction: column;
+  }
+}
+
+
+/* Owner dashboard action buttons */
+
+.owner-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.owner-add-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 17px;
+  border: none;
+  border-radius: 8px;
+  background: #6c3b8c;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.owner-add-btn:hover {
+  background: #4a2a5e;
+}
+
+/* Registration form */
+
+.owner-form-section {
+  margin-bottom: 30px;
+  padding: 25px;
+  background: white;
+  border: 1px solid #eeeaf1;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(40, 20, 50, 0.04);
+}
+
+.owner-venue-form {
+  margin-top: 25px;
+}
+
+.owner-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.owner-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.owner-form-group label {
+  color: #392448;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.owner-form-group input,
+.owner-form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ded7e5;
+  border-radius: 8px;
+  outline: none;
+  color: #292333;
+  background: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.owner-form-group input:focus,
+.owner-form-group textarea:focus {
+  border-color: #8b5fa8;
+  box-shadow: 0 0 0 3px rgba(139, 95, 168, 0.12);
+}
+
+.owner-form-group textarea {
+  resize: vertical;
+}
+
+.owner-full-width {
+  grid-column: 1 / -1;
+}
+
+.owner-form-note {
+  margin-top: 22px;
+  padding: 13px;
+  border-radius: 7px;
+  color: #a36b1f;
+  background: #fff7e8;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.owner-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.owner-cancel-btn,
+.owner-submit-btn {
+  padding: 11px 20px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.owner-cancel-btn {
+  border: 1px solid #ded7e5;
+  background: white;
+  color: #625b69;
+}
+
+.owner-submit-btn {
+  border: 1px solid #6c3b8c;
+  background: #6c3b8c;
+  color: white;
+}
+
+.owner-submit-btn:hover {
+  background: #4a2a5e;
+}
+
+.owner-cancel-btn:disabled,
+.owner-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Success message */
+
+.owner-success {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+  padding: 14px 16px;
+  border: 1px solid #d3eddf;
+  border-radius: 8px;
+  background: #e8f7ef;
+  color: #258458;
+  font-size: 14px;
+}
+
+/* Responsive form */
+
+@media (max-width: 768px) {
+  .owner-header-actions {
+    width: 100%;
+  }
+
+  .owner-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .owner-full-width {
+    grid-column: auto;
+  }
+
+  .owner-form-section {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .owner-header-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .owner-refresh-btn,
+  .owner-add-btn {
+    justify-content: center;
+  }
+
+  .owner-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .owner-cancel-btn,
+  .owner-submit-btn {
+    width: 100%;
+  }
+}

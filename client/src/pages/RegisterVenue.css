@@ -1,0 +1,488 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+/* ==============================
+   PAGE
+============================== */
+.register-venue-page {
+  min-height: 100vh;
+  width: 100%;
+  background: #f7f5fa;
+  font-family: 'DM Sans', sans-serif;
+  color: #282231;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* ==============================
+   HEADER
+============================== */
+
+.register-venue-header {
+  height: 76px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border-bottom: 1px solid #eee8f2;
+}
+
+.register-venue-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #62566d;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.register-venue-back:hover {
+  color: #6c3b8c;
+}
+
+.register-venue-logo {
+  font-family: 'Outfit', sans-serif;
+  font-size: 28px;
+  font-weight: 800;
+  color: #4a2a5e;
+  text-decoration: none;
+  letter-spacing: -1px;
+}
+
+.register-venue-logo span {
+  color: #8b5fa8;
+}
+
+/* ==============================
+   MAIN CONTAINER
+============================== */
+
+.register-venue-container {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 48px 24px 40px;
+  box-sizing: border-box;
+
+  flex: 1 0 auto;
+}
+
+/* ==============================
+   PAGE HEADING
+============================== */
+
+.register-venue-heading {
+  text-align: center;
+  margin-bottom: 34px;
+}
+
+.register-venue-heading-icon {
+  width: 68px;
+  height: 68px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eee5f5;
+  color: #6c3b8c;
+  border-radius: 20px;
+}
+
+.register-venue-eyebrow {
+  color: #8b5fa8;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin: 0 0 10px;
+}
+
+.register-venue-heading h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: #30233a;
+  letter-spacing: -1px;
+  margin: 0 0 12px;
+}
+
+.register-venue-heading > p:last-child {
+  max-width: 510px;
+  margin: 0 auto;
+  color: #817889;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ==============================
+   FORM CARD
+============================== */
+
+.register-venue-form {
+  background: #ffffff;
+  padding: 38px 42px;
+  border: 1px solid #eee8f2;
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(58, 32, 76, 0.06);
+}
+
+.register-venue-form h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+  color: #392847;
+  margin: 0 0 28px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #f0ebf3;
+}
+
+/* ==============================
+   FORM FIELDS
+============================== */
+
+.register-venue-field {
+  min-width: 0;
+  margin-bottom: 23px;
+}
+
+.register-venue-field label {
+  display: block;
+  color: #44364e;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+
+.register-venue-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 53px;
+  padding: 0 15px;
+  background: #fbfafc;
+  border: 1px solid #e9e3ed;
+  border-radius: 10px;
+  color: #967da5;
+  transition: all 0.2s ease;
+}
+
+.register-venue-input:focus-within {
+  background: #ffffff;
+  border-color: #8b5fa8;
+  box-shadow: 0 0 0 3px rgba(139, 95, 168, 0.11);
+}
+
+.register-venue-input svg {
+  flex-shrink: 0;
+}
+
+.register-venue-input input,
+.register-venue-input textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #33283b;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.register-venue-input input::placeholder,
+.register-venue-input textarea::placeholder {
+  color: #aaa1b0;
+  font-weight: 400;
+}
+
+.register-venue-input input {
+  height: 51px;
+}
+
+.register-venue-input textarea {
+  resize: vertical;
+  min-height: 105px;
+  padding: 15px 0;
+  line-height: 1.6;
+}
+
+/* Description field */
+
+.register-venue-textarea {
+  align-items: flex-start;
+  padding-top: 4px;
+}
+
+.register-venue-textarea svg {
+  margin-top: 14px;
+}
+
+/* ==============================
+   TWO COLUMN ROW
+============================== */
+
+.register-venue-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* ==============================
+   VENUE IMAGE UPLOAD
+============================== */
+
+.register-venue-upload {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 18px;
+  background: #fbfafc;
+  border: 1px dashed #cdb9d9;
+  border-radius: 12px;
+}
+
+.register-venue-upload-button {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 20px;
+  margin: 0 !important;
+  background: #6c3b8c;
+  color: #ffffff !important;
+  border-radius: 9px;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.register-venue-upload-button:hover {
+  background: #542d70;
+  transform: translateY(-1px);
+}
+
+.register-venue-upload small {
+  color: #897e91;
+  font-size: 12px;
+}
+
+/* Image preview */
+
+.register-venue-image-preview {
+  position: relative;
+  width: 100%;
+  max-width: 360px;
+  margin-top: 16px;
+  padding: 10px;
+  background: #f8f5fa;
+  border: 1px solid #eee5f3;
+  border-radius: 12px;
+}
+
+.register-venue-image-preview img {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.register-venue-image-preview p {
+  margin: 10px 30px 2px 2px;
+  color: #65566e;
+  font-size: 12px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.register-venue-remove-image {
+  position: absolute;
+  top: 17px;
+  right: 17px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #b42318;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.2s ease;
+}
+
+.register-venue-remove-image:hover {
+  background: #fff0ef;
+  transform: scale(1.05);
+}
+
+/* ==============================
+   ADMIN NOTICE
+============================== */
+
+.register-venue-notice {
+  margin: 8px 0 24px;
+  padding: 18px 20px;
+  background: #f6f0fa;
+  border: 1px solid #e8dcef;
+  border-left: 4px solid #8b5fa8;
+  border-radius: 10px;
+}
+
+.register-venue-notice strong {
+  display: block;
+  color: #5b3472;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.register-venue-notice p {
+  color: #766782;
+  font-size: 13px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* ==============================
+   ERROR AND SUCCESS
+============================== */
+
+.register-venue-error,
+.register-venue-success {
+  padding: 13px 15px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.register-venue-error {
+  color: #b42318;
+  background: #fff1f0;
+  border: 1px solid #f5ceca;
+}
+
+.register-venue-success {
+  color: #187443;
+  background: #edfaf2;
+  border: 1px solid #c8ead5;
+}
+
+/* ==============================
+   SUBMIT BUTTON
+============================== */
+
+.register-venue-submit {
+  width: 100%;
+  min-height: 54px;
+  border: none;
+  border-radius: 10px;
+  background: #6c3b8c;
+  color: #ffffff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 5px 14px rgba(108, 59, 140, 0.18);
+}
+
+.register-venue-submit:hover:not(:disabled) {
+  background: #542d70;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(108, 59, 140, 0.24);
+}
+
+.register-venue-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* ==============================
+   TABLET
+============================== */
+
+@media (max-width: 768px) {
+  .register-venue-container {
+    padding: 38px 20px 0;
+  }
+
+  .register-venue-form {
+    padding: 30px 26px;
+  }
+
+  .register-venue-heading h1 {
+    font-size: 31px;
+  }
+}
+
+/* ==============================
+   MOBILE
+============================== */
+
+@media (max-width: 550px) {
+  .register-venue-header {
+    height: 66px;
+    padding: 0 18px;
+  }
+
+  .register-venue-logo {
+    font-size: 25px;
+  }
+
+  .register-venue-back {
+    font-size: 12px;
+  }
+
+  .register-venue-container {
+    padding: 32px 15px 0;
+  }
+
+  .register-venue-heading {
+    margin-bottom: 25px;
+  }
+
+  .register-venue-heading-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 17px;
+  }
+
+  .register-venue-heading h1 {
+    font-size: 27px;
+  }
+
+  .register-venue-heading > p:last-child {
+    font-size: 13px;
+  }
+
+  .register-venue-form {
+    padding: 25px 19px;
+    border-radius: 15px;
+  }
+
+  .register-venue-form h2 {
+    font-size: 19px;
+  }
+
+  .register-venue-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .register-venue-field {
+    margin-bottom: 19px;
+  }
+}
+.register-venue-page > .home-footer {
+  width: 100%;
+  flex-shrink: 0;
+  margin-top: auto;
+}

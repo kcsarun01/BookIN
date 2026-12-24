@@ -1,0 +1,663 @@
+
+/* ==========================================
+   MANAGE VENUE PAGE
+========================================== */
+
+.manage-grounds-container {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 35px 24px 60px;
+  color: #202124;
+  box-sizing: border-box;
+}
+
+.manage-grounds-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.manage-grounds-header h1 {
+  font-size: 28px;
+  font-weight: 750;
+  margin: 0 0 8px;
+  color: #202124;
+}
+
+.manage-grounds-header p {
+  color: #777;
+  font-size: 14px;
+  margin: 0;
+}
+
+.refresh-btn,
+.edit-btn,
+.save-btn,
+.cancel-btn,
+.primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  border-radius: 9px;
+  padding: 11px 17px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.refresh-btn {
+  background: #f1edf5;
+  color: #633b80;
+}
+
+.refresh-btn:hover {
+  background: #e7ddef;
+}
+
+.edit-btn,
+.save-btn,
+.primary-btn {
+  background: #6c3b8c;
+  color: #fff;
+}
+
+.edit-btn:hover,
+.save-btn:hover,
+.primary-btn:hover {
+  background: #4a2a5e;
+  color: #fff;
+}
+
+.cancel-btn {
+  background: #f1f1f1;
+  color: #555;
+}
+
+.cancel-btn:hover {
+  background: #e4e4e4;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ==========================================
+   ALERT MESSAGES
+========================================== */
+
+.error-message,
+.success-message {
+  padding: 13px 16px;
+  border-radius: 9px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.error-message {
+  background: #fff0f0;
+  color: #c62828;
+  border: 1px solid #ffd4d4;
+}
+
+.success-message {
+  background: #edfff3;
+  color: #237a43;
+  border: 1px solid #c9f0d5;
+}
+
+/* ==========================================
+   EMPTY STATE
+========================================== */
+
+.empty-state {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 15px;
+  padding: 65px 20px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.empty-state svg {
+  color: #6c3b8c;
+  margin-bottom: 15px;
+}
+
+.empty-state h2 {
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.empty-state p {
+  color: #777;
+  margin-bottom: 22px;
+}
+
+/* ==========================================
+   VENUE SELECTOR
+========================================== */
+
+.venue-selector {
+  margin-bottom: 22px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.venue-selector label {
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.venue-selector select {
+  min-width: 220px;
+  padding: 11px 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  outline: none;
+}
+
+/* ==========================================
+   MAIN VENUE CARD
+========================================== */
+
+.manage-ground-card {
+  background: #fff;
+  border: 1px solid #ececec;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.045);
+}
+
+.manage-ground-card-header {
+  padding: 25px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.manage-ground-card-header h2 {
+  font-size: 23px;
+  font-weight: 750;
+  margin: 12px 0 7px;
+}
+
+.manage-ground-card-header p {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #777;
+  font-size: 14px;
+  margin: 0;
+}
+
+.status-approved {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #eaf8ef;
+  color: #27834b;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+/* ==========================================
+   VENUE DETAILS
+========================================== */
+
+.venue-details {
+  padding: 25px 28px;
+}
+
+.venue-cover {
+  width: 100%;
+  height: 320px;
+  background: #f5f2f8;
+  border-radius: 13px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.venue-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.venue-cover svg {
+  color: #aaa;
+}
+
+.venue-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.venue-info-grid > div {
+  padding: 15px;
+  background: #faf9fb;
+  border-radius: 10px;
+  min-width: 0;
+}
+
+.venue-info-grid strong {
+  font-size: 12px;
+  color: #777;
+  display: block;
+  margin-bottom: 7px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.venue-info-grid p {
+  font-size: 14px;
+  font-weight: 550;
+  color: #333;
+  margin: 0;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+/* ==========================================
+   VENUE FORM
+========================================== */
+
+.venue-form {
+  padding: 28px;
+}
+
+.venue-form h3 {
+  font-size: 20px;
+  margin: 0 0 25px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 650;
+  color: #444;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #dedede;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  box-sizing: border-box;
+  outline: none;
+  transition: 0.2s ease;
+  background: #fff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #6c3b8c;
+  box-shadow: 0 0 0 3px rgba(108, 59, 140, 0.09);
+}
+
+.form-group small {
+  color: #888;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.image-upload-label {
+  width: fit-content;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 17px;
+  background: #f2edf6;
+  color: #633b80;
+  border: 1px dashed #a98bbd;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 650;
+  transition: 0.2s ease;
+}
+
+.image-upload-label:hover {
+  background: #e9dff0;
+}
+
+.image-preview {
+  width: 230px;
+  height: 150px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 12px;
+}
+
+.image-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+/* ==========================================
+   VENUE PHOTO GALLERY
+========================================== */
+
+.venue-gallery-section {
+  padding: 28px;
+  border-top: 1px solid #eee;
+}
+
+.gallery-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.gallery-heading h3 {
+  margin: 0 0 7px;
+  font-size: 20px;
+  font-weight: 750;
+}
+
+.gallery-heading p {
+  margin: 0;
+  color: #888;
+  font-size: 13px;
+}
+
+.photo-count {
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #f1edf5;
+  color: #633b80;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Gallery grid */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.gallery-item {
+  position: relative;
+  min-width: 0;
+  height: 210px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f3f1f5;
+  border: 1px solid #eee;
+}
+
+.gallery-item > img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.gallery-item:hover > img {
+  transform: scale(1.045);
+}
+
+/* Cover photo label */
+
+.cover-badge {
+  position: absolute;
+  top: 11px;
+  left: 11px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 10px;
+  border-radius: 20px;
+  background: #6c3b8c;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Gallery action buttons */
+
+.gallery-actions {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  right: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  opacity: 0;
+  transform: translateY(5px);
+  transition: 0.2s ease;
+}
+
+.gallery-item:hover .gallery-actions {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.gallery-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 8px 11px;
+  border: none;
+  border-radius: 7px;
+  background: #fff;
+  color: #633b80;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.gallery-actions button:hover {
+  background: #f1e8f7;
+}
+
+.gallery-actions .delete-photo-btn {
+  background: #fff;
+  color: #d33c3c;
+}
+
+.gallery-actions .delete-photo-btn:hover {
+  background: #fff0f0;
+}
+
+.gallery-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ==========================================
+   ADD MORE PHOTOS
+========================================== */
+
+.add-photos-section {
+  margin-top: 30px;
+  padding: 23px;
+  background: #faf8fc;
+  border: 1px dashed #d5c4e1;
+  border-radius: 12px;
+}
+
+.add-photos-section h4 {
+  font-size: 16px;
+  margin: 0 0 15px;
+}
+
+.add-photos-section > small {
+  display: block;
+  margin-top: 10px;
+  color: #888;
+  font-size: 12px;
+}
+
+.selected-photo-count {
+  font-size: 13px;
+  font-weight: 700;
+  color: #633b80;
+  margin: 20px 0 12px;
+}
+
+.preview-gallery {
+  margin-top: 15px;
+}
+
+.preview-gallery .gallery-item {
+  height: 160px;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 900px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .venue-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .manage-grounds-container {
+    padding: 22px 14px 40px;
+  }
+
+  .manage-grounds-header {
+    align-items: flex-start;
+  }
+
+  .manage-grounds-header h1 {
+    font-size: 22px;
+  }
+
+  .manage-ground-card-header {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .venue-details,
+  .venue-gallery-section,
+  .venue-form {
+    padding: 18px;
+  }
+
+  .venue-cover {
+    height: 220px;
+  }
+
+  .venue-info-grid,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .gallery-item {
+    height: 150px;
+  }
+
+  .preview-gallery .gallery-item {
+    height: 130px;
+  }
+
+  .gallery-actions {
+    opacity: 1;
+    transform: none;
+    left: 5px;
+    right: 5px;
+    bottom: 5px;
+    gap: 4px;
+  }
+
+  .gallery-actions button {
+    padding: 7px 6px;
+    font-size: 10px;
+  }
+
+  .gallery-heading {
+    align-items: flex-start;
+  }
+
+  .gallery-heading h3 {
+    font-size: 17px;
+  }
+
+  .form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .form-actions button {
+    width: 100%;
+  }
+
+  .venue-selector {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .venue-selector select {
+    width: 100%;
+  }
+}

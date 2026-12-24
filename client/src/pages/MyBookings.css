@@ -1,0 +1,165 @@
+
+.my-bookings-page {
+  min-height: 100vh;
+  padding: 60px 7%;
+  background: #f8f7fc;
+}
+
+.my-bookings-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.my-bookings-header span {
+  color: #7254d5;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.my-bookings-header h1 {
+  color: #25213b;
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.my-bookings-header p {
+  color: #77738a;
+}
+
+.my-bookings-list {
+  max-width: 850px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.my-booking-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(50, 40, 100, 0.05);
+}
+
+.my-booking-info h2 {
+  color: #25213b;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.my-booking-info p {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #77738a;
+  margin: 9px 0;
+  font-size: 14px;
+}
+
+.my-booking-info svg {
+  color: #7254d5;
+}
+
+.booking-status {
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.booking-status.pending {
+  background: #fff4d8;
+  color: #a66b00;
+}
+
+.booking-status.confirmed {
+  background: #e1f7e9;
+  color: #188044;
+}
+
+.booking-status.cancelled {
+  background: #ffe5e5;
+  color: #c62828;
+}
+
+.booking-status.completed {
+  background: #eee9ff;
+  color: #7254d5;
+}
+
+.empty-bookings {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 45px 20px;
+  text-align: center;
+  background: white;
+  border-radius: 15px;
+  color: #77738a;
+}
+
+.empty-bookings svg {
+  color: #7254d5;
+  margin-bottom: 15px;
+}
+
+.empty-bookings h2 {
+  color: #25213b;
+  margin-bottom: 10px;
+}
+
+.booking-message,
+.my-bookings-page > .booking-error {
+  text-align: center;
+  margin: 25px 0;
+}
+
+@media (max-width: 600px) {
+  .my-booking-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .my-bookings-header h1 {
+    font-size: 28px;
+  }
+
+  .my-bookings-page {
+    padding: 40px 5%;
+  }
+}
+
+.booking-actions {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.cancel-booking-btn {
+  padding: 8px 15px;
+  background: #fff0f0;
+  color: #dc3545;
+  border: 1px solid #dc3545;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: 0.2s;
+}
+
+.cancel-booking-btn:hover {
+  background: #dc3545;
+  color: white;
+}
+
+.cancel-booking-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

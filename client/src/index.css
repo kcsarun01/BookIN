@@ -1,0 +1,346 @@
+
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+
+  /* BookIN Brand Colours */
+  --accent: #6C3B8C;
+  --accent-dark: #4A2A5E;
+  --accent-light: #8B5FA8;
+  --accent-bg: rgba(108, 59, 140, 0.1);
+  --accent-border: rgba(108, 59, 140, 0.5);
+
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px,
+    rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
+
+/* ==============================
+   SEARCH BELOW HERO
+============================== */
+
+.home-search-section {
+  width: 100%;
+  padding: 25px 8%;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #ffffff;
+}
+
+.home-search-section .home-search {
+  flex: 1;
+  max-width: 650px;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .home-search-section {
+    padding: 20px 6%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .home-search-section .home-search {
+    max-width: 100%;
+  }
+
+  .home-search-section .home-browse {
+    text-align: center;
+  }
+}
+
+/* ==============================
+   HOMEPAGE SEARCH RESULTS
+============================== */
+
+.home-search-results {
+  width: 95%;
+  margin: 0 auto;
+  padding: 20px 0 35px;
+}
+
+.home-search-results h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #151d2d;
+}
+
+.home-ground-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+/* ==============================
+   VENUE CARDS
+============================== */
+
+.home-ground-card {
+  overflow: hidden;
+  background: white;
+  border: 1px solid #e5e5ed;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.home-ground-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.09);
+}
+
+.home-ground-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.home-ground-info {
+  padding: 16px;
+}
+
+.home-ground-info h3 {
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.home-ground-info p {
+  margin-bottom: 6px;
+  color: #777;
+}
+
+.home-ground-info strong {
+  display: block;
+  margin: 12px 0;
+}
+
+/* ==============================
+   VIEW DETAILS BUTTON
+============================== */
+
+.home-ground-info a,
+.home-ground-book-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 20px;
+  background: #6C3B8C;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.home-ground-info a:hover,
+.home-ground-book-button:hover {
+  background: #4A2A5E;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.home-ground-pending {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 16px;
+  background: #f1edf4;
+  color: #6C3B8C;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ==============================
+   CLEAN SEARCH AND SPORTS ALIGNMENT
+============================== */
+
+.venue-search-section {
+  padding: 12px 0 25px;
+}
+
+.venue-search {
+  width: 95%;
+  min-height: 65px;
+  padding: 8px 18px;
+  gap: 14px;
+  border-radius: 12px;
+}
+
+.venue-search input {
+  font-size: 15px;
+  height: 42px;
+}
+
+.venue-search button {
+  padding: 11px 22px;
+  font-size: 14px;
+  border-radius: 8px;
+}
+
+.search-icon {
+  font-size: 25px;
+}
+
+.filter-link {
+  font-size: 24px;
+  width: 35px;
+}
+
+/* ==============================
+   SPORTS HEADING
+============================== */
+
+.browse-venues-section {
+  width: 95%;
+  margin: 0 auto;
+  padding: 10px 0 25px;
+}
+
+.browse-label {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.browse-venues-section h2 {
+  font-size: 28px;
+  margin: 7px 0 17px;
+}
+
+/* ==============================
+   SPORT BUTTONS
+============================== */
+
+.sport-pills {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.sport-pill {
+  padding: 10px 20px;
+  font-size: 14px;
+  border-radius: 30px;
+  white-space: nowrap;
+}
+
+/* ==============================
+   MOBILE RESPONSIVENESS
+============================== */
+
+@media (max-width: 600px) {
+  .browse-venues-section h2 {
+    font-size: 23px;
+  }
+
+  .sport-pills {
+    gap: 7px;
+  }
+
+  .sport-pill {
+    padding: 9px 14px;
+    font-size: 12px;
+  }
+
+  .home-ground-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-ground-card img {
+    height: 190px;
+  }
+
+  .home-ground-info {
+    padding: 14px;
+  }
+}

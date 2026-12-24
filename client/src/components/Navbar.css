@@ -1,0 +1,518 @@
+
+
+/* =========================================
+   BOOKIN NAVBAR
+========================================= */
+
+.bookin-navbar {
+  width: 100%;
+  height: 76px;
+  background: #ffffff;
+  border-bottom: 1px solid #eee8f2;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(74, 42, 94, 0.05);
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.bookin-navbar *,
+.bookin-navbar *::before,
+.bookin-navbar *::after {
+  box-sizing: border-box;
+}
+
+.bookin-navbar-inner {
+  width: 100%;
+  max-width: 1440px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* =========================================
+   LOGO
+========================================= */
+
+.bookin-logo {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  text-decoration: none;
+  color: #4a2a5e;
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  transition: opacity 0.2s ease;
+}
+
+.bookin-logo span {
+  color: #8b5fa8;
+}
+
+.bookin-logo:hover {
+  opacity: 0.85;
+}
+
+/* =========================================
+   NAVIGATION LINKS
+========================================= */
+
+.bookin-nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  flex: 1;
+  min-width: 0;
+}
+
+.bookin-nav-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  position: relative;
+  color: #51465b;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.bookin-nav-links a:hover {
+  color: #6c3b8c;
+}
+
+/* =========================================
+   BOOKING REQUESTS NOTIFICATION
+========================================= */
+
+.bookin-nav-links a.booking-requests-link {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  white-space: nowrap;
+}
+
+/* Red pending count */
+.bookin-nav-links .nav-notification-count {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+
+  background: #e53935;
+  color: #ffffff;
+
+  border: 2px solid #ffffff;
+  border-radius: 50px;
+
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-sizing: border-box;
+
+  transition: background 0.2s ease;
+}
+
+.bookin-nav-links .booking-requests-link:hover .nav-notification-count {
+  background: #c62828;
+}
+
+/* =========================================
+   RIGHT SIDE
+========================================= */
+
+.bookin-nav-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 18px;
+  flex-shrink: 0;
+}
+
+/* =========================================
+   PROFILE BUTTON
+========================================= */
+
+.profile-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.profile-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 7px 12px;
+  background: #ffffff;
+  border: 1px solid #e9e0ef;
+  border-radius: 30px;
+  color: #4a2a5e;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.profile-button:hover {
+  background: #f8f4fa;
+  border-color: #cdb9da;
+}
+
+.profile-avatar {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f1eaf5;
+  color: #60347e;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.profile-name {
+  color: #40334b;
+  font-size: 13px;
+  font-weight: 600;
+  max-width: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* =========================================
+   PROFILE DROPDOWN
+========================================= */
+
+.profile-dropdown {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  width: 230px;
+  background: #ffffff;
+  border: 1px solid #eee7f2;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 8px 28px rgba(40, 20, 55, 0.13);
+  z-index: 1100;
+  animation: dropdownFade 0.18s ease;
+}
+
+@keyframes dropdownFade {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dropdown-user {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px;
+  border-bottom: 1px solid #eee8f2;
+  margin-bottom: 7px;
+  min-width: 0;
+}
+
+.dropdown-user strong {
+  color: #302239;
+  font-size: 14px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.dropdown-user span {
+  color: #8b8192;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.dropdown-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 12px;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  color: #51465b;
+  text-decoration: none;
+  text-align: left;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background: #f5eff8;
+  color: #60347e;
+}
+
+.logout-item {
+  color: #d13d3d;
+}
+
+.logout-item:hover {
+  background: #fff0f0;
+  color: #b42318;
+}
+
+/* =========================================
+   GUEST BUTTONS
+========================================= */
+
+.guest-buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.guest-login {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 17px;
+  color: #60347e;
+  background: transparent;
+  border: 1px solid #d9c9e4;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.guest-login:hover {
+  background: #f5eff8;
+  border-color: #8055a0;
+}
+
+.guest-signup {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 18px;
+  color: #ffffff;
+  background: #6c3b8c;
+  border: 1px solid #6c3b8c;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.guest-signup:hover {
+  background: #4a2a5e;
+  border-color: #4a2a5e;
+}
+
+/* =========================================
+   MOBILE MENU BUTTON
+========================================= */
+
+.mobile-menu-button {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  background: #f7f2fa;
+  border: none;
+  border-radius: 8px;
+  color: #4a2a5e;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.mobile-menu-button:hover {
+  background: #eee4f5;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1050px) {
+  .bookin-navbar-inner {
+    padding: 0 3%;
+    gap: 18px;
+  }
+
+  .bookin-nav-links {
+    gap: 18px;
+  }
+
+  .bookin-nav-links a {
+    font-size: 13px;
+  }
+
+  .bookin-logo {
+    font-size: 24px;
+  }
+
+  .bookin-nav-right {
+    gap: 10px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+  .bookin-navbar {
+    height: 68px;
+  }
+
+  .bookin-navbar-inner {
+    padding: 0 18px;
+    gap: 12px;
+  }
+
+  .bookin-logo {
+    font-size: 25px;
+  }
+
+  .bookin-nav-right {
+    margin-left: auto;
+    gap: 10px;
+  }
+
+  .mobile-menu-button {
+    display: inline-flex;
+  }
+
+  .bookin-nav-links {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+
+    width: 100%;
+    padding: 15px 20px 20px;
+
+    background: #ffffff;
+    border-top: 1px solid #eee8f2;
+    border-bottom: 1px solid #eee8f2;
+
+    box-shadow: 0 8px 15px rgba(40, 20, 55, 0.08);
+
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 0;
+
+    z-index: 1050;
+  }
+
+  .bookin-nav-links.mobile-active {
+    display: flex;
+  }
+
+  .bookin-nav-links a {
+    width: 100%;
+    min-height: 45px;
+    justify-content: flex-start;
+    padding: 10px 5px;
+    border-bottom: 1px solid #f1edf3;
+    font-size: 14px;
+  }
+
+  .bookin-nav-links a:last-child {
+    border-bottom: none;
+  }
+
+  .bookin-nav-links a.booking-requests-link {
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+  }
+
+  .bookin-nav-links .nav-notification-count {
+    position: static;
+    margin-left: 0;
+  }
+
+  .profile-button {
+    padding: 5px;
+    border: none;
+  }
+
+  .profile-button:hover {
+    background: #f7f2fa;
+  }
+
+  .profile-name {
+    display: none;
+  }
+
+  .profile-avatar {
+    width: 34px;
+    height: 34px;
+  }
+
+  .profile-dropdown {
+    right: 0;
+    width: 220px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+  .bookin-navbar-inner {
+    padding: 0 13px;
+  }
+
+  .bookin-logo {
+    font-size: 23px;
+  }
+
+  .guest-buttons {
+    gap: 7px;
+  }
+
+  .guest-login,
+  .guest-signup {
+    padding: 8px 11px;
+    font-size: 12px;
+  }
+
+  .bookin-nav-right {
+    gap: 7px;
+  }
+}
